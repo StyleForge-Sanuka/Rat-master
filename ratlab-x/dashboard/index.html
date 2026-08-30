@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RATLAB X — Android Security Research Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">RX</span><div><strong>RATLAB X</strong><small>SECURITY LAB</small></div></div>
+      <nav id="nav">
+        <button class="nav-item active" data-tab="dashboard">Dashboard</button>
+        <button class="nav-item" data-tab="devices">Device Lab</button>
+        <button class="nav-item" data-tab="apk">APK Analyzer</button>
+        <button class="nav-item" data-tab="commands">Command Center</button>
+        <button class="nav-item" data-tab="screen">Screen Monitor</button>
+        <button class="nav-item" data-tab="camera">Camera Lab</button>
+        <button class="nav-item" data-tab="apps">App Inventory</button>
+        <button class="nav-item" data-tab="network">Network Monitor</button>
+        <button class="nav-item" data-tab="events">Live Events</button>
+        <button class="nav-item" data-tab="audit">Audit Log</button>
+      </nav>
+      <div class="sidebar-footer"><span class="dot"></span> AUTHORIZED LAB MODE</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">ANDROID SECURITY RESEARCH</div><h1 id="page-title">Dashboard</h1></div><div class="top-actions"><span id="api-state" class="pill">API CHECKING</span><button id="demo-refresh">Refresh</button></div></header>
+      <section id="content"></section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
